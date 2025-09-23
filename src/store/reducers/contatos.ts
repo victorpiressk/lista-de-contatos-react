@@ -8,9 +8,9 @@ type ContatosState = {
 const initialState: ContatosState = {
   itens: [
     {
-      nome: 'Victor',
+      nome: 'Victor Pires',
       email: 'teste@teste.com',
-      telefone: '12345678910',
+      telefone: '(12) 34567-8910',
       id: 1
     }
   ]
