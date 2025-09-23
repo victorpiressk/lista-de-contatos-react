@@ -7,7 +7,7 @@ export const ContainerListas = styled.ul`
 
 export const CampoDados = styled.input`
   font-size: 14px;
-  width: 100%;
+  width: 90%;
   border: none;
   background-color: transparent;
 `

@@ -3,6 +3,7 @@ import Lista from '../../components/Lista'
 import CabecalhoLista from '../../components/CabecalhoLista'
 import { RootReducer } from '../../store'
 import * as S from './styles'
+import { MainContainer, MainLayout } from '../../globalStyles'
 
 const ListaDeContatos = () => {
   const { itens } = useSelector((state: RootReducer) => state.contatos)
@@ -27,8 +28,8 @@ const ListaDeContatos = () => {
   const contatos = filtraContatos()
 
   return (
-    <S.MainContainer>
-      <S.LayoutLista>
+    <MainContainer>
+      <MainLayout>
         <CabecalhoLista />
         <S.ContainerListas>
           {contatos.map((c) => (
@@ -42,8 +43,8 @@ const ListaDeContatos = () => {
             </S.itensListas>
           ))}
         </S.ContainerListas>
-      </S.LayoutLista>
-    </S.MainContainer>
+      </MainLayout>
+    </MainContainer>
   )
 }
 

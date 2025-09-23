@@ -20,17 +20,6 @@ export const LayoutContent = styled.div`
   }
 `
 
-export const LayoutImg = styled.div`
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #d3ffe7;
-  height: 64px;
-  width: 64px;
-  margin-right: 8px;
-  border-radius: 50%;
-`
-
 export const CampoLabel = styled.label`
   padding: 6px;
   background-color: #f9fbff;

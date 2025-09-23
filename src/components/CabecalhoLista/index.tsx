@@ -4,6 +4,7 @@ import iconePesquisa from '../../icons/search.svg'
 import iconeUsers from '../../icons/users.svg'
 import { RootReducer } from '../../store'
 import { alterarTermo } from '../../store/reducers/filtro'
+import { LayoutImg } from '../../globalStyles'
 
 const CabecalhoLista = () => {
   const dispatch = useDispatch()
@@ -15,9 +16,9 @@ const CabecalhoLista = () => {
     <>
       <S.CabecalhoLista>
         <S.LayoutContent>
-          <S.LayoutImg>
+          <LayoutImg>
             <img src={iconeUsers} />
-          </S.LayoutImg>
+          </LayoutImg>
           <div>
             <h4>Contatos cadastrados</h4>
             <span>{quantidadeContatos.length}</span>
