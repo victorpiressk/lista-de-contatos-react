@@ -1,9 +1,9 @@
 import { useSelector } from 'react-redux'
-import Lista from '../../components/Lista'
-import CabecalhoLista from '../../components/CabecalhoLista'
+import Lista from '../Lista'
+import CabecalhoLista from '../CabecalhoLista'
 import { RootReducer } from '../../store'
-import * as S from './styles'
 import { MainContainer, MainLayout } from '../../globalStyles'
+import * as S from './styles'
 
 const ListaDeContatos = () => {
   const { itens } = useSelector((state: RootReducer) => state.contatos)

@@ -1,10 +1,12 @@
 import { FormEvent, useState } from 'react'
 import { useDispatch } from 'react-redux'
 import { useNavigate } from 'react-router-dom'
-import * as S from './styles'
-import { LayoutImg, MainContainer, MainLayout } from '../../globalStyles'
-import userIconeCheck from '../../icons/user-check.svg'
+import { IMaskInput } from 'react-imask'
+import Buttons from '../Buttons'
 import { cadastrar } from '../../store/reducers/contatos'
+import userIconeCheck from '../../assets/icons/user-check.svg'
+import { LayoutImg, MainContainer, MainLayout } from '../../globalStyles'
+import * as S from './styles'
 
 const FormCadastro = () => {
   const dispatch = useDispatch()
@@ -16,29 +18,6 @@ const FormCadastro = () => {
   const validaNome = () => {
     const nomeComoArray = nome.trim().includes(' ')
     return nomeComoArray
-  }
-
-  const formatarTelefone = (valor: string) => {
-    let numeros = valor.replace(/\D/g, '')
-
-    if (numeros.length > 11) {
-      numeros = numeros.substring(0, 11)
-    }
-
-    if (numeros.length <= 2) {
-      return `(${numeros}`
-    } else if (numeros.length <= 6) {
-      return `(${numeros.slice(0, 2)}) ${numeros.slice(2)}`
-    } else if (numeros.length <= 10) {
-      return `(${numeros.slice(0, 2)}) ${numeros.slice(2, 6)}-${numeros.slice(6)}`
-    } else {
-      return `(${numeros.slice(0, 2)}) ${numeros.slice(2, 7)}-${numeros.slice(7)}`
-    }
-  }
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const valorFormatado = formatarTelefone(e.target.value)
-    setTelefone(valorFormatado)
   }
 
   const cadastrarContato = (evento: FormEvent) => {
@@ -70,29 +49,35 @@ const FormCadastro = () => {
             <S.TituloForm>Novo Contato</S.TituloForm>
           </S.HeaderLayout>
           <S.Formulario onSubmit={cadastrarContato}>
-            <S.Campo
+            <input
               type="text"
+              value={nome}
               placeholder="Nome completo:"
               required
-              value={nome}
               onChange={({ target }) => setNome(target.value)}
             />
-            <S.Campo
+            <input
               type="email"
+              value={email}
               placeholder="E-mail:"
               required
-              value={email}
               onChange={({ target }) => setEmail(target.value)}
             />
-            <S.Campo
-              value={telefone}
-              onChange={handleChange}
+            <IMaskInput
               type="tel"
+              value={telefone}
               placeholder="Telefone: (12) 34567-8910"
-              maxLength={15}
               required
+              onAccept={(value) => setTelefone(value)}
+              mask="(00) 00000-0000"
             />
-            <S.BotaoCadastrar type="submit">Cadastrar</S.BotaoCadastrar>
+            <Buttons
+              type="submit"
+              title="Clique para cadastrar o contato"
+              active={true}
+            >
+              Cadastrar
+            </Buttons>
           </S.Formulario>
         </MainLayout>
       </MainContainer>

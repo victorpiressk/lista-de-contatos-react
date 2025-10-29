@@ -1,5 +1,5 @@
-import BarraLateral from '../../containers/BarraLateral'
-import ListaDeContatos from '../../containers/ListaDeContatos'
+import BarraLateral from '../../components/BarraLateral'
+import ListaDeContatos from '../../components/ListaDeContatos'
 
 const HomeLista = () => (
   <>

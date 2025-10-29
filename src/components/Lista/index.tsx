@@ -1,21 +1,19 @@
 import { useEffect, useState } from 'react'
 import { useDispatch } from 'react-redux'
-import * as S from './styles'
 import { remover, editar } from '../../store/reducers/contatos'
 import ContatosClass from '../../models/Contatos'
-import iconeEdit from '../../icons/edit.svg'
-import iconeExcluir from '../../icons/user-x.svg'
-import iconSave from '../../icons/save.svg'
-import iconStop from '../../icons/x-square.svg'
-
-type Props = ContatosClass
+import iconeEdit from '../../assets/icons/edit.svg'
+import iconeExcluir from '../../assets/icons/user-x.svg'
+import iconSave from '../../assets/icons/save.svg'
+import iconStop from '../../assets/icons/x-square.svg'
+import * as S from './styles'
 
 const Lista = ({
   nome: nomeOriginal,
   email: emailOriginal,
   telefone: telefoneOriginal,
   id
-}: Props) => {
+}: ContatosClass) => {
   const dispatch = useDispatch()
   const [estaEditando, setEstaEditando] = useState(false)
   const [nome, setNome] = useState('')

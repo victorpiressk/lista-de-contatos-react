@@ -1,10 +1,10 @@
 import { useDispatch, useSelector } from 'react-redux'
-import * as S from './styles'
-import iconePesquisa from '../../icons/search.svg'
-import iconeUsers from '../../icons/users.svg'
 import { RootReducer } from '../../store'
 import { alterarTermo } from '../../store/reducers/filtro'
 import { LayoutImg } from '../../globalStyles'
+import iconePesquisa from '../../assets/icons/search.svg'
+import iconeUsers from '../../assets/icons/users.svg'
+import * as S from './styles'
 
 const CabecalhoLista = () => {
   const dispatch = useDispatch()
@@ -12,6 +12,7 @@ const CabecalhoLista = () => {
   const quantidadeContatos = useSelector(
     (state: RootReducer) => state.contatos.itens
   )
+
   return (
     <>
       <S.CabecalhoLista>

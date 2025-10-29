@@ -1,5 +1,5 @@
-import BarraLateral from '../../containers/BarraLateral'
-import FormCadastro from '../../containers/FormCadastro'
+import BarraLateral from '../../components/BarraLateral'
+import FormCadastro from '../../components/FormCadastro'
 
 const Cadastro = () => (
   <>
