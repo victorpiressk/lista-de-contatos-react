@@ -1,7 +1,7 @@
 import styled from 'styled-components'
 import { breakpoints, colors } from '../../globalStyles'
 
-export const ContainerListas = styled.ul`
+export const ListContainer = styled.ul`
   height: 60vh;
   overflow-y: scroll;
 
@@ -9,7 +9,8 @@ export const ContainerListas = styled.ul`
     height: auto;
   }
 `
-export const itensListas = styled.li`
+
+export const ListItem = styled.li`
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   border-bottom: 1px solid ${colors.gray};

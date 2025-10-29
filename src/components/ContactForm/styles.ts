@@ -1,7 +1,7 @@
 import styled from 'styled-components'
 import { colors } from '../../globalStyles'
 
-export const Formulario = styled.form`
+export const Form = styled.form`
   max-width: 547px;
   width: 100%;
   font-size: 14px;
@@ -22,6 +22,7 @@ export const Formulario = styled.form`
     }
   }
 `
+
 export const HeaderLayout = styled.div`
   display: flex;
   align-items: center;
@@ -30,6 +31,6 @@ export const HeaderLayout = styled.div`
   border-bottom: 1px solid ${colors.gray};
 `
 
-export const TituloForm = styled.h2`
+export const FormTitle = styled.h2`
   color: ${colors.gray};
 `

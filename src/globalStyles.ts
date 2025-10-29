@@ -14,7 +14,7 @@ export const breakpoints = {
   mobile: '640px'
 }
 
-const EstiloGlobal = createGlobalStyle`
+const GlobalStyle = createGlobalStyle`
   * {
     margin: 0;
     padding: 0;
@@ -69,4 +69,4 @@ export const LayoutImg = styled.div`
   border-radius: 50%;
 `
 
-export default EstiloGlobal
+export default GlobalStyle

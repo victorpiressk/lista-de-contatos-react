@@ -1,31 +1,29 @@
 import { Provider } from 'react-redux'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import store from './store'
-import EstiloGlobal, { Container } from './globalStyles'
-import HomeLista from './pages/HomeLista'
-import Cadastro from './pages/Cadastro'
+import GlobalStyle, { Container } from './globalStyles'
+import HomeList from './pages/HomeList'
+import Register from './pages/Register'
 
-const rotas = createBrowserRouter([
+const routes = createBrowserRouter([
   {
     path: '/',
-    element: <HomeLista />
+    element: <HomeList />
   },
   {
     path: '/cadastrar',
-    element: <Cadastro />
+    element: <Register />
   }
 ])
 
 function App() {
   return (
-    <>
-      <Provider store={store}>
-        <EstiloGlobal />
-        <Container>
-          <RouterProvider router={rotas} />
-        </Container>
-      </Provider>
-    </>
+    <Provider store={store}>
+      <GlobalStyle />
+      <Container>
+        <RouterProvider router={routes} />
+      </Container>
+    </Provider>
   )
 }
 

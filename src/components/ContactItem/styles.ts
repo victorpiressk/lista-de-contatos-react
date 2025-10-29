@@ -1,29 +1,29 @@
 import styled from 'styled-components'
 
-export const ContainerListas = styled.ul`
+export const ContainerList = styled.ul`
   height: 60vh;
   overflow-y: scroll;
 `
 
-export const CampoDados = styled.input`
+export const DataField = styled.input`
   font-size: 14px;
   width: 90%;
   border: none;
   background-color: transparent;
 `
 
-export const BarraAcoes = styled.div`
+export const ActionBar = styled.div`
   display: grid;
   grid-template-columns: repeat(2, 1fr);
 `
 
-export const BotaoLista = styled.button`
+export const ListButton = styled.button`
   border: none;
   background-color: transparent;
   cursor: pointer;
 `
 
-export const Icone = styled.img`
+export const Icon = styled.img`
   width: 16px;
   height: 16px;
 `

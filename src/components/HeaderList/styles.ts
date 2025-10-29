@@ -1,7 +1,7 @@
 import { styled } from 'styled-components'
 import { breakpoints, colors } from '../../globalStyles'
 
-export const CabecalhoLista = styled.div`
+export const Header = styled.div`
   margin-bottom: 32px;
   display: flex;
   justify-content: space-between;
@@ -11,6 +11,7 @@ export const CabecalhoLista = styled.div`
     margin-bottom: 0;
   }
 `
+
 export const LayoutContent = styled.div`
   display: flex;
 
@@ -29,7 +30,7 @@ export const LayoutContent = styled.div`
   }
 `
 
-export const CampoLabel = styled.label`
+export const LabelField = styled.label`
   padding: 6px;
   background-color: ${colors.white2};
   border: 1px solid ${colors.gray};
@@ -38,7 +39,7 @@ export const CampoLabel = styled.label`
   align-items: center;
 `
 
-export const CampoInput = styled.input`
+export const InputField = styled.input`
   margin-left: 8px;
   background-color: ${colors.white2};
   border: none;
@@ -48,20 +49,21 @@ export const CampoInput = styled.input`
     outline: none;
   }
 `
-export const ContainerTitulos = styled.div`
+
+export const TitlesContainer = styled.div`
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   border-bottom: 1px solid ${colors.gray};
   padding: 16px;
 `
 
-export const TitulosLista = styled.h3`
+export const ListTitle = styled.h3`
   font-size: 14px;
   font-weight: normal;
   color: ${colors.gray};
 `
 
-export const Icone = styled.img`
+export const Icon = styled.img`
   width: 16px;
   height: 16px;
 `
