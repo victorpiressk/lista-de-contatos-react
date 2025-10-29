@@ -1,46 +1,68 @@
-# Getting Started with Create React App
+# Lista de contatos React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A Lista de contatos é um projeto desenvolvido em React com TypeScript que permite ao usuário gerenciar seus contatos de forma eficiente, adicionando, editando, removendo e pesquisando contatos.
 
-## Available Scripts
+## 🛠 Tecnologias Utilizadas
 
-In the project directory, you can run:
+- React
+- TypeScript
+- Redux Toolkit (gerenciamento de estado)
+- React Router (navegação entre páginas)
+- Styled Components (estilização modular)
+- react-imask (máscara para input de telefone)
 
-### `npm start`
+## 💻 Como usar via Fork
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### 1. Fork do repositório
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Clique no botão Fork no GitHub para criar uma cópia do repositório na sua conta.
 
-### `npm test`
+### 2. Clonar seu fork localmente
+```
+https://github.com/<seu-usuario>/lista-de-contatos-react.git
+cd lista-de-contatos-react
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 3. Instalar dependências
+```sh
+npm install
+```
 
-### `npm run build`
+### 4. Rodar o projeto em desenvolvimento
+```sh
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 5. Acessar o projeto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Abra http://localhost:3000 no navegador.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 💡 Funcionalidades
 
-### `npm run eject`
+- Adicionar novos contatos com nome completo, e-mail e telefone.
+- Editar contatos existentes diretamente na lista.
+- Remover contatos com apenas um clique.
+- Pesquisar contatos por nome, e-mail ou telefone.
+- Input de telefone com máscara (99) 99999-9999 usando react-imask.
+- Design responsivo para desktop, tablet e mobile.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🎨 Estilização
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Layout centralizado com grid e flexbox.
+- Inputs e botões com feedback visual (hover/focus).
+- Harmonização de cores e tipografia para uma interface limpa.
+- Layout responsivo, adaptando-se a diferentes tamanhos de tela.
+- Uso de Styled Components para modularidade e manutenção do código.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## 📁 Estrutura de Componentes
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **App.tsx** – container principal que gerencia o roteamento e integra o Redux.
+- **pages/HomeList.tsx** – página inicial que exibe a lista de contatos.
+- **pages/Register.tsx** – página para adicionar novos contatos.
+- **components/ContactItem/** – componente que exibe cada contato individualmente com opções de editar e remover.
+- **components/ContactList/** – componente que organiza e renderiza todos os contatos filtrados.
+- **components/HeaderList/** – cabeçalho da lista de contatos com busca e contagem.
+- **components/SideBar/** – barra lateral com navegação entre páginas.
+- **store/** – Redux store e slices (``contacts.ts`` e ``filter.ts``).
+- **models/Contact.ts** – modelo TypeScript do contato.
+- **globalStyles.ts** – estilos globais e constantes de cores/breakpoints.
